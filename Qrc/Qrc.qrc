@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>horizontal.png</file>
+        <file>vertical.png</file>
+    </qresource>
+</RCC>
